@@ -1,0 +1,87 @@
+.card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: #f0f0f0;
+}
+
+.badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cocktail {
+    background-color: #fff0f0;
+    color: var(--primary-color);
+}
+
+.mocktail {
+    background-color: #e6fffa;
+    color: var(--secondary-color);
+}
+
+.title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+    padding-right: 4rem;
+    /* space for badge */
+}
+
+.section {
+    margin-bottom: 1rem;
+}
+
+.section h4 {
+    font-size: 0.9rem;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.list li {
+    margin-bottom: 0.25rem;
+}
+
+.missing {
+    color: var(--primary-color);
+    font-style: italic;
+}
+
+.text {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.garnish {
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+    color: #666;
+}
